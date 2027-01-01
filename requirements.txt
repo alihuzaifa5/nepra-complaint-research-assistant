@@ -1,0 +1,27 @@
+# Electricity Complaint Research Assistant - dependencies
+# All free / open-source. No paid APIs.
+# Install with:  python -m pip install -r requirements.txt
+
+# --- Stage 0: ingest (needed on Day 1) ---
+PyMuPDF==1.24.10          # PDF text extraction (imported as "fitz")
+
+# --- Stage 1: retrieval (Day 2) ---
+sentence-transformers==3.0.1   # embedding models (intfloat/multilingual-e5-small)
+faiss-cpu==1.8.0               # vector index
+scikit-learn==1.5.1            # TF-IDF baseline + evaluation metrics
+numpy==1.26.4                  # pinned <2: faiss-cpu 1.8.0 is built against numpy 1.x
+
+# --- Stage 3: verification (Day 4) ---
+# Both are pulled in by sentence-transformers; pinned here to the versions this
+# project was actually tested with, so the environment reproduces exactly.
+torch==2.16.0
+transformers==4.57.6
+
+# --- UI (Day 5) ---
+streamlit==1.38.0
+
+# --- Optional: OCR fallback for scanned PDFs ---
+# Needs the Tesseract program installed separately, so it stays commented out
+# until we actually hit a scanned PDF.
+# pytesseract==0.3.13
+# pdf2image==1.17.0

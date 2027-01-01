@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/pdfs/*.pdf
+data/processed/*.jsonl
+data/processed/*.csv
+data/processed/*.faiss
+data/processed/*.faiss.ids.json
+reports/*.md
+!data/pdfs/.gitkeep
+!data/processed/.gitkeep
