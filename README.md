@@ -143,7 +143,3 @@ reports/          generated reports
 ## Licence
 
 MIT - see [LICENSE](LICENSE).
-
-## AI tools used
-Claude Code (Anthropic) was used to help write and explain the code. Every
-design choice is documented in `src/config.py` comments and the written report.
